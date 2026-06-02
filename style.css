@@ -1,0 +1,17 @@
+.carousel-track {
+    display: flex;
+    gap: 12px;
+    width: max-content;
+    animation: scroll-left 30s linear infinite;
+}
+.carousel-track:hover { animation-play-state: paused; }
+    @keyframes scroll-left {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+.carousel-wrapper {
+    overflow: hidden;
+    width: 100%;
+    mask-image: linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%);
+}
